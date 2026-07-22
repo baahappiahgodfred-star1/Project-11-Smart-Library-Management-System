@@ -83,7 +83,7 @@ export default function App() {
 
       <footer className="site-footer">
         <p>
-          Smart Library Management System, Project 11 &middot; built by Godfred Appiah Baah
+          Smart Library Management System. Project 11, built by Godfred Appiah Baah.
         </p>
       </footer>
     </>

@@ -15,13 +15,13 @@ borrowing and returning, and a librarian desk for member records, check-ins and 
 You need Node 18+. You do **not** need to install MongoDB.
 
 ```bash
-# terminal 1, API
+# terminal 1: API
 cd backend
 cp .env.example .env          # Windows: copy .env.example .env
 npm install
 npm run dev                   # http://localhost:5000
 
-# terminal 2, React app
+# terminal 2: React app
 cd frontend
 npm install
 npm run dev                   # http://localhost:5173
@@ -181,7 +181,7 @@ smart-library-management-system/
 |---|---|---|
 | `PORT` | `5000` | API port |
 | `MONGO_URI` | *(blank)* | Blank uses in-memory Mongo; set it to persist |
-| `JWT_SECRET` |, | **Required.** Signing secret |
+| `JWT_SECRET` | none | **Required.** Signing secret |
 | `JWT_EXPIRES_IN` | `7d` | Token lifetime |
 | `CLIENT_ORIGIN` | `http://localhost:5173` | CORS origin |
 | `LOAN_PERIOD_DAYS` | `14` | Loan length |
