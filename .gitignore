@@ -1,0 +1,21 @@
+node_modules/
+dist/
+build/
+
+# Environment, .env.example is committed, real secrets are not
+.env
+.env.local
+.env.*.local
+
+# mongodb-memory-server caches its downloaded mongod binary here
+.cache/
+.mongodb-binaries/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
